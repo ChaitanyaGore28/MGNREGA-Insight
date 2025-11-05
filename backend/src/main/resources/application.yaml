@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: mgnrega-backend
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017
+      database: mgnrega_db
+  redis:
+    host: localhost
+    port: 6379
+    timeout: 60000ms
+  codec:
+    max-in-memory-size: 16777216
+
+mgnrega:
+  default:
+    state: MAHARASHTRA
+  data-gov:
+    base-url: https://api.data.gov.in/resource/ee03643a-ee4c-48c2-ac30-9f2ff26ab722
+    api-key: "579b464db66ec23bdd000001db80f2c1ce1a46e56aa6db5ecbc986d5"
